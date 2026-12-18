@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14253b"/>
+      <stop offset="100%" stop-color="#223e5e"/>
+    </linearGradient>
+    <linearGradient id="baize" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f7b53"/>
+      <stop offset="100%" stop-color="#125537"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#room)"/>
+  <!-- Overhead warm lamp glow -->
+  <ellipse cx="400" cy="285" rx="340" ry="150" fill="#ffe7bd" opacity=".12"/>
+  <path d="M270 50 H530 L570 95 H230 Z" fill="#ee7c43"/>
+  <rect x="394" y="0" width="12" height="52" fill="#0d1827"/>
+  <!-- Table wood frame & baize -->
+  <rect x="85" y="195" width="630" height="235" rx="22" fill="#5e371f"/>
+  <rect x="115" y="220" width="570" height="185" rx="10" fill="url(#baize)"/>
+  <!-- Pockets -->
+  <circle cx="122" cy="227" r="14" fill="#0d1827"/>
+  <circle cx="400" cy="224" r="13" fill="#0d1827"/>
+  <circle cx="678" cy="227" r="14" fill="#0d1827"/>
+  <circle cx="122" cy="398" r="14" fill="#0d1827"/>
+  <circle cx="400" cy="401" r="13" fill="#0d1827"/>
+  <circle cx="678" cy="398" r="14" fill="#0d1827"/>
+  <!-- Triangle balls -->
+  <circle cx="515" cy="312" r="13" fill="#c9392b"/>
+  <circle cx="540" cy="297" r="13" fill="#c9392b"/>
+  <circle cx="540" cy="327" r="13" fill="#c9392b"/>
+  <circle cx="565" cy="282" r="13" fill="#c9392b"/>
+  <circle cx="565" cy="312" r="13" fill="#1a1f24"/>
+  <circle cx="565" cy="342" r="13" fill="#c9392b"/>
+  <circle cx="290" cy="312" r="14" fill="#fbfaf7"/>
+  <circle cx="430" cy="312" r="13" fill="#e6a62e"/>
+  <!-- Cue stick -->
+  <line x1="95" y1="355" x2="268" y2="318" stroke="#e5c799" stroke-width="7" stroke-linecap="round"/>
+  <line x1="95" y1="355" x2="155" y2="342" stroke="#142b49" stroke-width="8" stroke-linecap="round"/>
+</svg>

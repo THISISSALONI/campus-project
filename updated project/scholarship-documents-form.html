@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scholarship Required Documents Checklist (SC/ST/OBC) | IPS-CTM Gwalior</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 40px;
+      background: #f3f1ec;
+      color: #111827;
+      font-family: "Times New Roman", Georgia, serif;
+      line-height: 1.38;
+    }
+
+    .toolbar {
+      max-width: 840px;
+      margin: 0 auto 16px;
+      padding: 12px 16px;
+      background: #142b49;
+      color: #fff;
+      border-radius: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .toolbar-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 7px;
+      border: 0;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-print {
+      background: #f47c3c;
+      color: #fff;
+    }
+
+    .btn-back {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+    }
+
+    .sheet {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 24px 32px 26px;
+      background: #fff;
+      border: 1px solid #d1d5db;
+      box-shadow: 0 8px 24px rgba(17, 24, 39, 0.08);
+    }
+
+    .sheet-header {
+      text-align: center;
+      border-bottom: 1.5px solid #111;
+      padding-bottom: 10px;
+    }
+
+    .college-title {
+      display: inline-block;
+      margin: 0 0 3px;
+      padding: 3px 14px;
+      background: #111;
+      color: #fff;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .sub-institute {
+      margin: 2px 0;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .college-address {
+      margin: 2px 0 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .form-title {
+      display: inline-block;
+      margin: 0;
+      padding: 3px 12px;
+      background: #111;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .hindi-title {
+      margin: 5px 0 0;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .meta-row {
+      display: flex;
+      gap: 16px;
+      margin: 11px 0 10px;
+      font-size: 13px;
+      align-items: flex-end;
+    }
+
+    .field {
+      display: flex;
+      align-items: flex-end;
+      gap: 7px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .field.wide {
+      flex: 1.5;
+    }
+
+    .field label {
+      white-space: nowrap;
+      font-weight: 700;
+    }
+
+    .line-input {
+      flex: 1;
+      min-width: 40px;
+      border: 0;
+      border-bottom: 1px solid #111;
+      background: transparent;
+      font: inherit;
+      font-size: 13px;
+      padding: 1px 4px;
+      color: #111;
+      outline: none;
+    }
+
+    .doc-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 12px;
+      font-size: 12px;
+    }
+
+    .doc-table th,
+    .doc-table td {
+      border: 1px solid #111;
+      padding: 4.5px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .doc-table th {
+      background: #f3f4f6;
+      font-weight: 700;
+    }
+
+    .doc-table td.sno {
+      width: 36px;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    .doc-table td.chk {
+      width: 44px;
+      text-align: center;
+    }
+
+    .doc-hi {
+      display: block;
+      color: #374151;
+      font-size: 11px;
+      margin-top: 1px;
+    }
+
+    .section-badge-wrap {
+      text-align: center;
+      margin: 10px 0 7px;
+    }
+
+    .section-badge {
+      display: inline-block;
+      padding: 2px 12px;
+      background: #111;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .notes-box {
+      border: 1px solid #111;
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+
+    .notes-box ol {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .notes-box li {
+      margin-bottom: 3px;
+    }
+
+    .sig-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-top: 14px;
+      font-size: 12.5px;
+    }
+
+    .sig-block {
+      min-width: 195px;
+    }
+
+    .sig-line {
+      display: inline-block;
+      width: 120px;
+      border-bottom: 1px solid #111;
+      vertical-align: bottom;
+    }
+
+    .coord-bar {
+      margin-top: 10px;
+      padding-top: 7px;
+      border-top: 1px dashed #6b7280;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.8px;
+    }
+
+    @page {
+      size: A4;
+      margin: 9mm 11mm;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: #fff;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .sheet {
+        max-width: none;
+        border: 0;
+        box-shadow: none;
+        padding: 4px 6px;
+      }
+
+      .college-title,
+      .form-title,
+      .section-badge,
+      .doc-table th {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sheet {
+        padding: 16px 14px;
+      }
+
+      .meta-row,
+      .sig-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="toolbar">
+    <span class="toolbar-title">IPS-CTM Gwalior — Scholarship Documents Checklist (SC/ST/OBC)</span>
+    <div class="toolbar-actions">
+      <button type="button" class="btn btn-print" onclick="window.print()">Print / Save as PDF</button>
+      <a class="btn btn-back" href="index.html#support">← Back to Student Support</a>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="sheet-header">
+      <h1 class="college-title">IPS College of Technology &amp; Management</h1>
+      <p class="sub-institute">An Institute of IPS Group of Colleges</p>
+      <p class="college-address">P.O. IPS College, Shivpuri Link Road, Gwalior - 474001 · Ph: 0751-3052400</p>
+      <h2 class="form-title">Required Documents for Scholarship (SC / ST / OBC)</h2>
+      <p class="hindi-title">छात्रवृत्ति (अनुसूचित जाति / जनजाति एवं पिछड़ा वर्ग) हेतु आवश्यक दस्तावेज</p>
+    </header>
+
+    <div class="meta-row">
+      <div class="field wide">
+        <label for="scName">Student Name :</label>
+        <input id="scName" class="line-input" type="text">
+      </div>
+      <div class="field">
+        <label for="scCourse">Course / Sem :</label>
+        <input id="scCourse" class="line-input" type="text">
+      </div>
+      <div class="field">
+        <label for="scDate">Date :</label>
+        <input id="scDate" class="line-input" type="text">
+      </div>
+    </div>
+
+    <table class="doc-table" aria-label="Scholarship required documents list">
+      <thead>
+        <tr>
+          <th style="width:36px; text-align:center;">S.No.</th>
+          <th>Document Required (English &amp; Hindi)</th>
+          <th style="width:44px; text-align:center;">Tick</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="sno">01</td>
+          <td>Printout of online filled scholarship application form.<span class="doc-hi">ऑनलाइन भरा हुआ फॉर्म का प्रिन्ट आउट।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 1"></td>
+        </tr>
+        <tr>
+          <td class="sno">02</td>
+          <td>Affix latest colour photograph on the application form.<span class="doc-hi">फॉर्म में नवीनतम कलर फोटो चस्पा करें।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 2"></td>
+        </tr>
+        <tr>
+          <td class="sno">03</td>
+          <td>Beneficiary (Hitgrahi) Portal registration copy (for SC / ST students).<span class="doc-hi">हितग्राही पोर्टल रजिस्ट्रेशन कॉपी (एस.सी./एस.टी. छात्रों के लिए)।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 3"></td>
+        </tr>
+        <tr>
+          <td class="sno">04</td>
+          <td>Photocopy of permanent digital Caste Certificate.<span class="doc-hi">स्थाई जाति प्रमाण पत्र की छायाप्रति (डिजिटल जाति प्रमाण पत्र)।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 4"></td>
+        </tr>
+        <tr>
+          <td class="sno">05</td>
+          <td>Photocopy of Domicile (Moolnivasi) Certificate.<span class="doc-hi">मूलनिवासी प्रमाण पत्र की छायाप्रति।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 5"></td>
+        </tr>
+        <tr>
+          <td class="sno">06</td>
+          <td>Copy of valid latest Income Certificate of father/guardian.<span class="doc-hi">पिता/पालक का नवीनतम वैध आय प्रमाण पत्र की कॉपी।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 6"></td>
+        </tr>
+        <tr>
+          <td class="sno">07</td>
+          <td>If parent is in Govt. service: original current-year Income Certificate / Form-16 issued by employer with mandatory department outward/registration number &amp; date.<span class="doc-hi">यदि पालक शासकीय सेवा में सेवारत हैं तो नियोक्ता द्वारा जारी वर्तमान सत्र का आय प्रमाण पत्र / फॉर्म-16 (विभाग के जावक/पंजीयन क्रमांक एवं दिनांक सहित मूलप्रति)।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 7"></td>
+        </tr>
+        <tr>
+          <td class="sno">08</td>
+          <td>Photocopy of Class 10th &amp; 12th marksheets.<span class="doc-hi">10वीं एवं 12वीं की अंकसूची की छायाप्रति।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 8"></td>
+        </tr>
+        <tr>
+          <td class="sno">09</td>
+          <td>Photocopy of all previous semester marksheets.<span class="doc-hi">सभी सेमेस्टर की अंकसूची की छायाप्रति।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 9"></td>
+        </tr>
+        <tr>
+          <td class="sno">10</td>
+          <td>Photocopy of current studying year's fee receipt.<span class="doc-hi">अध्ययनरत वर्ष की फीस रसीद की छायाप्रति।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 10"></td>
+        </tr>
+        <tr>
+          <td class="sno">11</td>
+          <td>Bank-verified photocopy of Aadhaar-linked bank passbook clearly showing IFSC code.<span class="doc-hi">आधार लिंक बैंक खाते की छायाप्रति जिसमें IFSC नम्बर अंकित हो एवं बैंक द्वारा प्रमाणित हो।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 11"></td>
+        </tr>
+        <tr>
+          <td class="sno">12</td>
+          <td>Original Affidavit by father/guardian declaring annual income from all sources and occupation.<span class="doc-hi">पिता/पालक की समस्त स्त्रोतों से वार्षिक आय एवं व्यवसाय का घोषणा शपथ पत्र (मूलप्रति)।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 12"></td>
+        </tr>
+        <tr>
+          <td class="sno">13</td>
+          <td>Original Self-Affidavit by the student confirming that all submitted information and documents are true and authentic.<span class="doc-hi">छात्र/छात्रा द्वारा प्रस्तुत आवेदन में समस्त जानकारी एवं दस्तावेज सत्य होने का शपथ पत्र (मूलप्रति)।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 13"></td>
+        </tr>
+        <tr>
+          <td class="sno">14</td>
+          <td>Original Transfer Certificate / TC (for 1st year / Lateral Entry students).<span class="doc-hi">ओरिजनल टी.सी. (फर्स्ट ईयर / लेटरल एंट्री छात्रों के लिए)।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 14"></td>
+        </tr>
+        <tr>
+          <td class="sno">15</td>
+          <td>Photocopy of Samagra ID.<span class="doc-hi">समग्र आई.डी. की छायाप्रति।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 15"></td>
+        </tr>
+        <tr>
+          <td class="sno">16</td>
+          <td>Photocopy of Aadhaar Card.<span class="doc-hi">आधार कार्ड की छायाप्रति।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 16"></td>
+        </tr>
+        <tr>
+          <td class="sno">17</td>
+          <td>If father is deceased: Father's Death Certificate (in this case, Income Certificate must be in mother's name).<span class="doc-hi">यदि पिता नहीं हैं तो पिता का मृत्यु प्रमाण पत्र (इस स्थिति में आय प्रमाण पत्र माता के नाम से होना चाहिए)।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 17"></td>
+        </tr>
+        <tr>
+          <td class="sno">18</td>
+          <td>Bank Aadhaar Link Form.<span class="doc-hi">बैंक आधार लिंक फॉर्म।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 18"></td>
+        </tr>
+        <tr>
+          <td class="sno">19</td>
+          <td>Admission Slip (for 1st year students).<span class="doc-hi">एडमिशन स्लिप (फर्स्ट ईयर छात्रों के लिए)।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 19"></td>
+        </tr>
+        <tr>
+          <td class="sno">20</td>
+          <td>Admission Form (for 1st year students).<span class="doc-hi">एडमिशन फार्म (फर्स्ट ईयर छात्रों के लिए)।</span></td>
+          <td class="chk"><input type="checkbox" aria-label="Document 20"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="section-badge-wrap"><span class="section-badge">Important Notes / महत्वपूर्ण निर्देश</span></div>
+    <div class="notes-box">
+      <ol>
+        <li><strong>Matching Income:</strong> Income declared on the application form, Income Certificate, and Affidavit must be identical. <span class="doc-hi">आवेदन, आय प्रमाण पत्र और शपथ पत्र की आय समान होनी चाहिए।</span></li>
+        <li><strong>Self-Attestation:</strong> All photocopied documents must be self-attested by the student. <span class="doc-hi">सभी दस्तावेज स्वप्रमाणित होने चाहिए।</span></li>
+        <li><strong>No Rough Paper:</strong> Any document submitted on rough paper will be treated as invalid. <span class="doc-hi">कोई भी दस्तावेज रफ कागज पर होने की स्थिति में अमान्य माना जायेगा।</span></li>
+        <li><strong>Strict Serial Order:</strong> Arrange and submit all documents in the exact serial order listed above. <span class="doc-hi">सभी दस्तावेज उपरोक्त क्रमानुसार होने चाहिए।</span></li>
+      </ol>
+    </div>
+
+    <div class="sig-row">
+      <div class="sig-block">
+        <div><strong>Student Signature &amp; Date:</strong> <span class="sig-line"></span></div>
+      </div>
+      <div class="sig-block">
+        <div><strong>Verified by Scholarship Coordinator:</strong> <span class="sig-line"></span></div>
+      </div>
+    </div>
+
+    <div class="coord-bar">
+      <span><strong>Scholarship Coordinator:</strong> Mr. Narendra · <strong>Contact:</strong> +91 74153 33170</span>
+      <span><strong>Office Hours:</strong> 11:00 AM – 1:00 PM &amp; 2:00 PM – 3:30 PM</span>
+    </div>
+  </main>
+</body>
+
+</html>

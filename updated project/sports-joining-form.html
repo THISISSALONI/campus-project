@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Application Form for Joining Campus Sports | IPS Group of Colleges</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 40px;
+      background: #f3f1ec;
+      color: #111827;
+      font-family: "Times New Roman", Georgia, serif;
+      line-height: 1.4;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 16px;
+      padding: 12px 16px;
+      background: #142b49;
+      color: #fff;
+      border-radius: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .toolbar-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 7px;
+      border: 0;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-print {
+      background: #f47c3c;
+      color: #fff;
+    }
+
+    .btn-back {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 26px 34px 28px;
+      background: #fff;
+      border: 1px solid #d1d5db;
+      box-shadow: 0 8px 24px rgba(17, 24, 39, 0.08);
+    }
+
+    .sheet-header {
+      position: relative;
+      text-align: center;
+      padding-right: 135px;
+      min-height: 112px;
+    }
+
+    .college-title {
+      display: inline-block;
+      margin: 0 0 4px;
+      padding: 3px 14px;
+      background: #111;
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .college-address {
+      margin: 3px 0 8px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .form-title {
+      display: inline-block;
+      margin: 0;
+      padding: 2px 12px;
+      background: #111;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .photo-box {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 118px;
+      height: 122px;
+      border: 1.5px solid #111;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-size: 13px;
+      padding: 6px;
+    }
+
+    .form-grid {
+      margin-top: 14px;
+      font-size: 13.5px;
+    }
+
+    .row {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 9px;
+      align-items: flex-end;
+    }
+
+    .field {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .field.wide {
+      flex: 1.45;
+    }
+
+    .field label {
+      white-space: nowrap;
+    }
+
+    .line-input {
+      flex: 1;
+      min-width: 40px;
+      border: 0;
+      border-bottom: 1px solid #111;
+      background: transparent;
+      font: inherit;
+      font-size: 13.5px;
+      padding: 1px 4px;
+      color: #111;
+      outline: none;
+    }
+
+    .line-input:focus {
+      border-bottom-color: #142b49;
+      background: #f8fafc;
+    }
+
+    .college-choices {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      border-bottom: 1px solid #111;
+      padding: 0 4px 1px;
+      flex: 1;
+    }
+
+    .college-choices label {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .sports-checks {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 4px 10px;
+      border: 1px solid #111;
+      padding: 7px 10px;
+      margin: 4px 0 10px;
+      font-size: 12.5px;
+    }
+
+    .sports-checks label {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+    }
+
+    .section-badge-wrap {
+      text-align: center;
+      margin: 14px 0 9px;
+    }
+
+    .section-badge {
+      display: inline-block;
+      padding: 2px 12px;
+      background: #111;
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .rules-list {
+      margin: 0 0 10px;
+      padding-left: 18px;
+      font-size: 12.5px;
+      text-align: justify;
+    }
+
+    .rules-list li {
+      margin-bottom: 3px;
+    }
+
+    .paragraph {
+      margin: 0 0 10px;
+      font-size: 13px;
+      text-align: justify;
+    }
+
+    .inline-input {
+      width: 175px;
+      border: 0;
+      border-bottom: 1px solid #111;
+      background: transparent;
+      font: inherit;
+      font-size: 13px;
+      padding: 0 4px;
+      outline: none;
+    }
+
+    .inline-input.short {
+      width: 110px;
+    }
+
+    .sig-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+
+    .sig-block {
+      min-width: 190px;
+    }
+
+    .sig-block.right {
+      text-align: left;
+    }
+
+    .sig-line {
+      display: inline-block;
+      width: 120px;
+      border-bottom: 1px solid #111;
+      vertical-align: bottom;
+    }
+
+    .divider {
+      border: 0;
+      border-top: 1px dashed #6b7280;
+      margin: 13px 0 9px;
+    }
+
+    @page {
+      size: A4;
+      margin: 10mm 12mm;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: #fff;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .sheet {
+        max-width: none;
+        border: 0;
+        box-shadow: none;
+        padding: 6px 10px;
+      }
+
+      .college-title,
+      .form-title,
+      .section-badge {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sheet {
+        padding: 18px 16px;
+      }
+
+      .sheet-header {
+        padding-right: 0;
+      }
+
+      .photo-box {
+        position: static;
+        margin: 12px auto 0;
+      }
+
+      .sports-checks {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+
+      .sig-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="toolbar">
+    <span class="toolbar-title">IPS Group of Colleges — Sports Joining Form (Fill on screen or print blank)</span>
+    <div class="toolbar-actions">
+      <button type="button" class="btn btn-print" onclick="window.print()">Print / Save as PDF</button>
+      <a class="btn btn-back" href="index.html#sports">← Back to Sports</a>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="sheet-header">
+      <h1 class="college-title">IPS Group of Colleges</h1>
+      <p class="college-address">P.O. IPS College, Shivpuri Link Road, Gwalior - 474001</p>
+      <h2 class="form-title">Application Form for Joining Campus Sports &amp; Trials</h2>
+      <div class="photo-box">Passport size<br>photo</div>
+    </header>
+
+    <section class="form-grid" aria-label="Student sports details">
+      <div class="row">
+        <div class="field wide">
+          <label for="studentName">Name of Student :</label>
+          <input id="studentName" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label>College :</label>
+          <span class="college-choices">
+            <label><input type="radio" name="college" value="CTM"> CTM</label>
+            <span>/</span>
+            <label><input type="radio" name="college" value="COF"> COF</label>
+            <span>/</span>
+            <label><input type="radio" name="college" value="COP"> COP</label>
+          </span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field wide">
+          <label for="fatherName">Father's Name :</label>
+          <input id="fatherName" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label for="dob">DOB / Age :</label>
+          <input id="dob" class="line-input" type="text">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field wide">
+          <label for="course">Course &amp; Branch :</label>
+          <input id="course" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label for="yearSem">Year / Sem :</label>
+          <input id="yearSem" class="line-input" type="text">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field wide">
+          <label for="enrollNo">Enrollment / Roll No. :</label>
+          <input id="enrollNo" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label for="mobile">(Mob. No.) :</label>
+          <input id="mobile" class="line-input" type="tel">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field wide">
+          <label for="email">E-Mail :</label>
+          <input id="email" class="line-input" type="email">
+        </div>
+        <div class="field">
+          <label for="parentTel">Parent Contact :</label>
+          <input id="parentTel" class="line-input" type="tel">
+        </div>
+      </div>
+
+      <div style="margin-top: 6px;">Sport(s) Applying for Selection Trials (Tick applicable) :</div>
+      <div class="sports-checks" aria-label="Sports selection">
+        <label><input type="checkbox" name="sport" value="Badminton"> Badminton</label>
+        <label><input type="checkbox" name="sport" value="Shooting"> 10m Shooting</label>
+        <label><input type="checkbox" name="sport" value="Basketball"> Basketball</label>
+        <label><input type="checkbox" name="sport" value="Volleyball"> Volleyball</label>
+        <label><input type="checkbox" name="sport" value="Cricket"> Cricket</label>
+        <label><input type="checkbox" name="sport" value="Football"> Football</label>
+        <label><input type="checkbox" name="sport" value="Table Tennis"> Table Tennis</label>
+        <label><input type="checkbox" name="sport" value="Lawn Tennis"> Lawn Tennis</label>
+        <label><input type="checkbox" name="sport" value="Boxing"> Boxing</label>
+        <label><input type="checkbox" name="sport" value="Squash"> Squash</label>
+        <label><input type="checkbox" name="sport" value="Billiards"> Billiards</label>
+        <label><input type="checkbox" name="sport" value="Chess"> Chess</label>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>Preferred Timing :</label>
+          <span class="college-choices">
+            <label><input type="radio" name="batch" value="Whole Day"> Whole Day</label>
+            <span>/</span>
+            <label><input type="radio" name="batch" value="2 to 4 PM"> 2:00 – 4:00 PM</label>
+          </span>
+        </div>
+        <div class="field wide">
+          <label>Personal / Separate Coaching (Separate Fee) :</label>
+          <span class="college-choices">
+            <label><input type="radio" name="personalCoaching" value="Yes"> Yes</label>
+            <span>/</span>
+            <label><input type="radio" name="personalCoaching" value="No"> No</label>
+          </span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="pastLevel">Previous Sports Level Played (Nodal / State / West Zone / National) :</label>
+          <input id="pastLevel" class="line-input" type="text">
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="How to join rules and declaration">
+      <div class="section-badge-wrap"><span class="section-badge">How to Join &amp; Rules</span></div>
+      <ol class="rules-list">
+        <li><strong>Proper Sports Uniform:</strong> All students must wear proper sports attire (lower, t-shirt, or shorts) and non-marking shoes for indoor courts.</li>
+        <li><strong>Registration Through Trials &amp; Own Equipment:</strong> Selection trials run from <strong>August to March</strong> (practice runs whole day or <strong>2:00 PM – 4:00 PM</strong>); students wanting to join in between can contact Sports Faculty (8821966600 / 831918830) and must bring their own personal sports equipment.</li>
+        <li><strong>Separate Fee for Personal Coaching:</strong> Regular college trial practice is covered under campus sports; separate / personal coaching carries a separate fee.</li>
+        <li><strong>Representation, Trips &amp; Trophies:</strong> Students playing for the college may attend other campus sports. Progression through <strong>1st Nodal → 2nd State Team → 3rd MP West Zone / Overall India</strong> follows Government guidelines; outstation trips are halfly (50%) sponsored by the college, and all trophies won are placed in the college.</li>
+      </ol>
+
+      <div class="section-badge-wrap"><span class="section-badge">Declaration</span></div>
+      <p class="paragraph">
+        I <input class="inline-input" type="text" aria-label="Student declaration name"> son/daughter of Mr.
+        <input class="inline-input" type="text" aria-label="Father name"> hereby declare that I am medically fit and have read all the sports joining rules &amp; regulations. I undertake to appear for trials in proper sports uniform with my own equipment and abide by all Government and Institute guidelines.
+      </p>
+
+      <div class="sig-row">
+        <div class="sig-block">
+          <div><strong>Signature of Guardian/Parent</strong></div>
+          <div>Date: <span class="sig-line"></span></div>
+        </div>
+        <div class="sig-block right">
+          <div><strong>Signature of Student</strong></div>
+          <div>Date: <span class="sig-line"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section aria-label="For sports office only">
+      <div class="section-badge-wrap"><span class="section-badge">For Sports Office Only</span></div>
+      <div class="sig-row" style="margin-top: 4px;">
+        <div>Trial Status: Recommended / Not recommended</div>
+        <div class="sig-block right">
+          <div><strong>Signature of Trial Coach / Vinay Kr. Yadav</strong></div>
+          <div>Date: <span class="sig-line"></span></div>
+        </div>
+      </div>
+
+      <p class="paragraph" style="margin-top: 9px;">
+        Personal coaching fee (if opted) of Rs. <input class="inline-input short" type="text" aria-label="Coaching fee amount"> received against receipt no.
+        <input class="inline-input short" type="text" aria-label="Receipt number"> · Sport / Batch Allotted:
+        <input class="inline-input" type="text" aria-label="Sport and batch allotted">
+      </p>
+
+      <div class="sig-row" style="margin-top: 8px;">
+        <div class="sig-block">
+          <div><strong>Signature of Sports Officer</strong></div>
+          <div>Mr. Vikram Singh Tomar · Date: <span class="sig-line"></span></div>
+        </div>
+        <div class="sig-block right">
+          <div><strong>Signature of HOD (Physical Education)</strong></div>
+          <div>Mr. Bharatendu Sharma · Date: <span class="sig-line"></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

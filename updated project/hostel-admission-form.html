@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Application Form for Admission in Hostel | IPS Group of Colleges</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 40px;
+      background: #f3f1ec;
+      color: #111827;
+      font-family: "Times New Roman", Georgia, serif;
+      line-height: 1.4;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 16px;
+      padding: 12px 16px;
+      background: #142b49;
+      color: #fff;
+      border-radius: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .toolbar-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 7px;
+      border: 0;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-print {
+      background: #f47c3c;
+      color: #fff;
+    }
+
+    .btn-back {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 36px 30px;
+      background: #fff;
+      border: 1px solid #d1d5db;
+      box-shadow: 0 8px 24px rgba(17, 24, 39, 0.08);
+    }
+
+    .sheet-header {
+      position: relative;
+      text-align: center;
+      padding-right: 135px;
+      min-height: 112px;
+    }
+
+    .college-title {
+      display: inline-block;
+      margin: 0 0 4px;
+      padding: 3px 14px;
+      background: #111;
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .college-address {
+      margin: 3px 0 8px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .form-title {
+      display: inline-block;
+      margin: 0;
+      padding: 2px 12px;
+      background: #111;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .photo-box {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 118px;
+      height: 122px;
+      border: 1.5px solid #111;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-size: 13px;
+      padding: 6px;
+    }
+
+    .form-grid {
+      margin-top: 14px;
+      font-size: 13.5px;
+    }
+
+    .row {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 9px;
+      align-items: flex-end;
+    }
+
+    .field {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .field.wide {
+      flex: 1.45;
+    }
+
+    .field label {
+      white-space: nowrap;
+    }
+
+    .line-input {
+      flex: 1;
+      min-width: 40px;
+      border: 0;
+      border-bottom: 1px solid #111;
+      background: transparent;
+      font: inherit;
+      font-size: 13.5px;
+      padding: 1px 4px;
+      color: #111;
+      outline: none;
+    }
+
+    .line-input:focus {
+      border-bottom-color: #142b49;
+      background: #f8fafc;
+    }
+
+    .college-choices {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      border-bottom: 1px solid #111;
+      padding: 0 4px 1px;
+      flex: 1;
+    }
+
+    .college-choices label {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .section-badge-wrap {
+      text-align: center;
+      margin: 16px 0 10px;
+    }
+
+    .section-badge {
+      display: inline-block;
+      padding: 2px 12px;
+      background: #111;
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .paragraph {
+      margin: 0 0 10px;
+      font-size: 13px;
+      text-align: justify;
+    }
+
+    .inline-input {
+      width: 175px;
+      border: 0;
+      border-bottom: 1px solid #111;
+      background: transparent;
+      font: inherit;
+      font-size: 13px;
+      padding: 0 4px;
+      outline: none;
+    }
+
+    .inline-input.short {
+      width: 110px;
+    }
+
+    .sig-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+
+    .sig-block {
+      min-width: 190px;
+    }
+
+    .sig-block.right {
+      text-align: left;
+    }
+
+    .sig-line {
+      display: inline-block;
+      width: 120px;
+      border-bottom: 1px solid #111;
+      vertical-align: bottom;
+    }
+
+    .divider {
+      border: 0;
+      border-top: 1px dashed #6b7280;
+      margin: 14px 0 10px;
+    }
+
+    @page {
+      size: A4;
+      margin: 10mm 12mm;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: #fff;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .sheet {
+        max-width: none;
+        border: 0;
+        box-shadow: none;
+        padding: 6px 10px;
+      }
+
+      .college-title,
+      .form-title,
+      .section-badge {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sheet {
+        padding: 18px 16px;
+      }
+
+      .sheet-header {
+        padding-right: 0;
+      }
+
+      .photo-box {
+        position: static;
+        margin: 12px auto 0;
+      }
+
+      .row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+
+      .sig-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="toolbar">
+    <span class="toolbar-title">IPS Group of Colleges — Hostel Admission Form (Fill on screen or print blank)</span>
+    <div class="toolbar-actions">
+      <button type="button" class="btn btn-print" onclick="window.print()">Print / Save as PDF</button>
+      <a class="btn btn-back" href="index.html#hostel">← Back to Hostel</a>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="sheet-header">
+      <h1 class="college-title">IPS Group of Colleges</h1>
+      <p class="college-address">P.O. IPS College, Shivpuri Link Road, Gwalior - 474001</p>
+      <h2 class="form-title">Application Form for Admission in Hostel</h2>
+      <div class="photo-box">Passport size<br>photo</div>
+    </header>
+
+    <section class="form-grid" aria-label="Student details">
+      <div class="row">
+        <div class="field wide">
+          <label for="studentName">Name of Student :</label>
+          <input id="studentName" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label>College :</label>
+          <span class="college-choices">
+            <label><input type="radio" name="college" value="CTM"> CTM</label>
+            <span>/</span>
+            <label><input type="radio" name="college" value="COF"> COF</label>
+            <span>/</span>
+            <label><input type="radio" name="college" value="COP"> COP</label>
+          </span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field wide">
+          <label for="course">Course :</label>
+          <input id="course" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label for="year">Year :</label>
+          <input id="year" class="line-input" type="text" placeholder="1st / 2nd Year">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="permAddr1">Permanent Address :</label>
+          <input id="permAddr1" class="line-input" type="text">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <input class="line-input" type="text" aria-label="Permanent Address line 2">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field wide">
+          <label for="village">Village / Town :</label>
+          <input id="village" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label for="distState">Dist &amp; State :</label>
+          <input id="distState" class="line-input" type="text">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field wide">
+          <label for="po">P.O. :</label>
+          <input id="po" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label for="email">E-Mail :</label>
+          <input id="email" class="line-input" type="email">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field wide">
+          <label for="ps">P.S. :</label>
+          <input id="ps" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label for="tel">(Tele. No.) :</label>
+          <input id="tel" class="line-input" type="tel">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field wide">
+          <label for="guardian">Name &amp; Add of local Guardian :</label>
+          <input id="guardian" class="line-input" type="text">
+        </div>
+        <div class="field">
+          <label for="relation">Relationship :</label>
+          <input id="relation" class="line-input" type="text">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="reason">Reason of seeking Hostel accommodation :</label>
+          <input id="reason" class="line-input" type="text">
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Declaration">
+      <div class="section-badge-wrap"><span class="section-badge">Declaration</span></div>
+      <p class="paragraph">
+        I <input class="inline-input" type="text" aria-label="Student declaration name"> son/daughter of Mr.
+        <input class="inline-input" type="text" aria-label="Father name"> hereby declare that I have read the rules
+        &amp; regulations of the hostel. I hereby undertake to abide by the rules &amp; regulations of the hostel. In
+        the event of any indiscipline activity on my part, the Institute authority, in the interest of maintaining
+        peaceful environment, is empowered to take any disciplinary action as deem necessary.
+      </p>
+
+      <div class="sig-row">
+        <div></div>
+        <div class="sig-block right">
+          <div><strong>Signature of Student</strong></div>
+          <div>Date: <span class="sig-line"></span></div>
+        </div>
+      </div>
+
+      <p class="paragraph" style="margin-top: 10px;">My ward shall abide by all the rules and regulation of the Hostel.</p>
+      <div class="sig-row" style="margin-top: 6px;">
+        <div class="sig-block">
+          <div><strong>Signature of Guardian/Parent</strong></div>
+          <div>Date: <span class="sig-line"></span></div>
+        </div>
+        <div></div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section aria-label="For office only">
+      <div class="section-badge-wrap"><span class="section-badge">For office only</span></div>
+      <div class="sig-row" style="margin-top: 4px;">
+        <div>Recommended / Not recommended</div>
+        <div class="sig-block right">
+          <div><strong>Signature of Principal</strong></div>
+          <div>Date: <span class="sig-line"></span></div>
+        </div>
+      </div>
+
+      <p class="paragraph" style="margin-top: 10px;">
+        Hostel fees of Rs. <input class="inline-input short" type="text" aria-label="Hostel fees amount"> have been
+        received from <input class="inline-input" type="text" aria-label="Received from"> against receipt no.
+        <input class="inline-input short" type="text" aria-label="Receipt number">
+      </p>
+
+      <div class="sig-row" style="margin-top: 6px;">
+        <div></div>
+        <div class="sig-block right">
+          <div><strong>Signature of Accounts Officer</strong></div>
+          <div>Date: <span class="sig-line"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section aria-label="For hostel use only">
+      <div class="section-badge-wrap"><span class="section-badge">For Hostel Use Only</span></div>
+      <div class="form-grid" style="margin-top: 8px;">
+        <div class="row">
+          <div class="field wide">
+            <span>Name :</span>
+            <span class="line-input"></span>
+          </div>
+          <div class="field">
+            <span>College :</span>
+            <span class="line-input"></span>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field wide">
+            <span>Course :</span>
+            <span class="line-input"></span>
+          </div>
+          <div class="field">
+            <span>Room allotted :</span>
+            <span class="line-input"></span>
+          </div>
+        </div>
+      </div>
+      <p class="paragraph" style="margin-top: 6px;">
+        Above student maybe allowed in the Hostel effective <span class="sig-line" style="width: 180px;"></span>
+      </p>
+      <div class="sig-row" style="margin-top: 8px;">
+        <div></div>
+        <div class="sig-block right">
+          <div><strong>Signature of Hostel Warden</strong></div>
+          <div>Date: <span class="sig-line"></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

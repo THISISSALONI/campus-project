@@ -1,0 +1,1151 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142b49">
+  <title>IPS Group of Colleges | Student Campus Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<style>
+  @scope (.bootstrap-area) {
+    @import url("https://cdn.jsdelivr.net");
+  }
+</style> -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" data-view="overview" aria-label="IPS Group of Colleges home">
+        <span class="brand-icon">IPS</span>
+        <span class="brand-copy"><strong>IPS Group of Colleges</strong><small>GWALIOR CAMPUS GUIDE</small></span>
+      </a>
+
+      <p class="nav-caption">CAMPUS GUIDE</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-view="overview"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-link" data-view="buildings"><span class="nav-icon">▦</span>Campus Buildings</button>
+        <button class="nav-link" data-view="academics"><span class="nav-icon">▤</span>Academics</button>
+        <button class="nav-link" data-view="dignitaries"><span class="nav-icon">✦</span>Dignitaries</button>
+        <button class="nav-link" data-view="support"><span class="nav-icon">❖</span>Student Support</button>
+        <button class="nav-link" data-view="sports"><span class="nav-icon">◉</span>Sports</button>
+        <button class="nav-link" data-view="hostel"><span class="nav-icon">⌂</span>Hostel</button>
+        <button class="nav-link" data-view="map"><span class="nav-icon">⌖</span>Campus Map</button>
+      </nav>
+
+      <div class="sidebar-help">
+        <div class="help-spark">✳</div>
+        <strong>New around here?</strong>
+        <p>Find the places, people and information you need to feel at home.</p>
+        <button class="text-button" data-view="map">Explore the campus <span>↗</span></button>
+      </div>
+      <div class="sidebar-footer"><span class="status-dot"></span> IPS Gwalior Campus Hub</div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div class="breadcrumb"><span>IPS Group of Colleges</span><b>/</b><strong id="currentSection">Overview</strong></div>
+        <div class="top-actions">
+          <label class="search-wrap" for="siteSearch"><span>⌕</span><input id="siteSearch" type="search"
+              placeholder="Search campus…" autocomplete="off"><kbd>⌘ K</kbd></label>
+          <button class="profile-button" type="button" title="Student profile">S</button>
+        </div>
+        <div class="search-results" id="searchResults" role="listbox" aria-label="Search results"></div>
+      </header>
+
+      <div class="content-wrap">
+        <!-- OVERVIEW is the main/front page of IPS Group of Colleges. -->
+        <section class="view active" id="overview" aria-labelledby="overview-title">
+          <div class="welcome-line">
+            <div>
+              <p class="eyebrow">IPS GROUP OF COLLEGES · SHIVPURI LINK ROAD, GWALIOR</p>
+              <h1 id="overview-title">Welcome to<br><span>IPS Gwalior.</span></h1>
+              <p class="intro">Your all-in-one student companion for campus blocks, 12 sports, hostel life, support coordinators, and official printable forms.</p>
+            </div>
+            <div class="today-card"><span class="today-icon">☀</span>
+              <div><small>80-ACRE CAMPUS</small><strong>IPS Group of Colleges</strong><span>Learn • Compete • Belong</span></div>
+            </div>
+          </div>
+
+          <div class="overview-banner overview-banner--visual">
+            <div class="banner-content">
+              <span class="banner-label"><i></i> IPS STUDENT PORTAL</span>
+              <h2>Everything on campus,<br>one click away.</h2>
+              <p>Navigate academic buildings, explore 12 sports with NIS coaching, reach coordinators, or check live GPS directions.</p>
+              <div class="overview-hero-pills" aria-label="Campus highlights">
+                <span><strong>80 Acres</strong> Campus</span>
+                <span><strong>08</strong> Key Blocks</span>
+                <span><strong>12</strong> Campus Sports</span>
+                <span><strong>12</strong> Anti-Ragging Squad</span>
+              </div>
+              <div class="banner-buttons">
+                <button class="button button-orange" data-view="map">Open Campus Map <span>↗</span></button>
+                <button class="button button-outline" data-view="support">Student Support <span>→</span></button>
+              </div>
+            </div>
+
+            <div class="overview-collage" aria-label="Campus photo highlights">
+              <button class="collage-card collage-card--main" type="button" data-view="buildings">
+                <img src="images/buildings/01-engineering.jpg" alt="IPS College of Technology &amp; Management">
+                <span class="collage-caption"><strong>IPS-CTM Engineering</strong><small>Est. 2007 · Labs &amp; Workshop</small></span>
+              </button>
+              <button class="collage-card" type="button" data-view="sports">
+                <img src="images/sports/cricket.jpg" alt="IPS Campus Sports &amp; Cricket Ground">
+                <span class="collage-caption"><strong>12 Sports</strong><small>Trials &amp; Coaches</small></span>
+              </button>
+              <button class="collage-card" type="button" data-view="buildings">
+                <img src="images/buildings/05-central-library.jpg" alt="Central Library IPS-CTM">
+                <span class="collage-caption"><strong>Central Library</strong><small>25,091+ Books</small></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">VISUAL CAMPUS TOUR</p>
+              <h2>Explore IPS campus life</h2>
+              <p>Tap any highlight card to jump straight into facilities, timings, and interactive details.</p>
+            </div><span class="section-count">04 CAMPUS HIGHLIGHTS</span>
+          </div>
+
+          <div class="overview-showcase-grid">
+            <button class="showcase-photo-card" type="button" data-view="buildings">
+              <div class="showcase-img-wrap">
+                <img src="images/buildings/02-education.jpg" alt="Academic Blocks at IPS Group of Colleges" loading="lazy">
+                <span class="showcase-tag">ACADEMIC BLOCKS</span>
+              </div>
+              <div class="showcase-body">
+                <strong>Buildings &amp; Central Library</strong>
+                <p>Engineering, Education, Pharmacy, MBA &amp; 25,091+ textbook DELNET library.</p>
+                <span>Explore 8 buildings →</span>
+              </div>
+            </button>
+
+            <button class="showcase-photo-card" type="button" data-view="sports">
+              <div class="showcase-img-wrap">
+                <img src="images/buildings/06-sports.jpg" alt="Indoor Stadium and Sports Complex" loading="lazy">
+                <span class="showcase-tag">SPORTS COMPLEX</span>
+              </div>
+              <div class="showcase-body">
+                <strong>12 Sports &amp; 3 Coaches</strong>
+                <p>Badminton, 10m Shooting, Cricket, Football, Boxing, Chess &amp; Aug–Mar trials.</p>
+                <span>Explore sports →</span>
+              </div>
+            </button>
+
+            <button class="showcase-photo-card" type="button" data-view="hostel">
+              <div class="showcase-img-wrap showcase-art-hostel">
+                <span class="showcase-art-icon" aria-hidden="true">⌂</span>
+                <span class="showcase-tag">RESIDENTIAL</span>
+              </div>
+              <div class="showcase-body">
+                <strong>Hostel &amp; 7-Day Mess</strong>
+                <p>Boys hostel rooms, 24/7 power, Wi-Fi, weekly menu &amp; admission form.</p>
+                <span>View hostel info →</span>
+              </div>
+            </button>
+
+            <button class="showcase-photo-card" type="button" data-view="map">
+              <div class="showcase-img-wrap">
+                <img src="images/buildings/08-cafeteria.jpg" alt="IPS Campus Cafeteria" loading="lazy">
+                <span class="showcase-tag">LOCATOR &amp; CAFETERIA</span>
+              </div>
+              <div class="showcase-body">
+                <strong>Campus Map &amp; Cafeteria</strong>
+                <p>Interactive 8-building layout plus live Google Maps directions to IPS Gwalior.</p>
+                <span>Open map &amp; GPS →</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">A GOOD PLACE TO START</p>
+              <h2>Quick links</h2>
+              <p>Jump straight to the section or support desk you need.</p>
+            </div><span class="section-count">07 QUICK ACTIONS</span>
+          </div>
+          <!-- Quick-link tiles switch sections or scroll to content on this page; they do not open new pages. -->
+          <div class="quick-grid">
+            <button class="quick-card" data-view="buildings"><span class="quick-icon peach">▦</span><span
+                class="quick-title">Campus buildings</span><span class="quick-desc">Find departments, labs &amp; library.</span><span class="quick-arrow">↗</span></button>
+            <button class="quick-card" data-view="sports"><span class="quick-icon lavender">◉</span><span
+                class="quick-title">Sports &amp; athletics</span><span class="quick-desc">12 sports, 3 coaches &amp; trial info.</span><span class="quick-arrow">↗</span></button>
+            <button class="quick-card" data-view="support" data-scroll="connections"><span
+                class="quick-icon green">❖</span><span class="quick-title">Quick connections</span><span
+                class="quick-desc">Scholarships, TC, Hostel &amp; Wellness.</span><span class="quick-arrow">↗</span></button>
+            <button class="quick-card" data-view="support" data-scroll="anti-ragging"><span
+                class="quick-icon rose">🛡</span><span class="quick-title">Anti-Ragging squad</span><span
+                class="quick-desc">12 squad contacts &amp; T&amp;C PDF.</span><span class="quick-arrow">↗</span></button>
+            <button class="quick-card" data-view="hostel"><span class="quick-icon sand">⌂</span><span
+                class="quick-title">Hostel &amp; mess menu</span><span class="quick-desc">Rooms, warden &amp; 7-day meals.</span><span class="quick-arrow">↗</span></button>
+            <button class="quick-card" data-view="hostel" data-scroll="cafeteria"><span
+                class="quick-icon butter">☕</span><span class="quick-title">Campus cafeteria</span><span
+                class="quick-desc">Snacks, meals &amp; campus dining.</span><span class="quick-arrow">↗</span></button>
+            <button class="quick-card join-card" data-view="map"><span
+                class="quick-icon navy">⌖</span><span class="quick-title">Campus map &amp; GPS</span><span
+                class="quick-desc">8-building campus layout &amp; live Google Maps pin.</span><span class="quick-arrow">↗</span></button>
+          </div>
+
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">HELPFUL PEOPLE</p>
+              <h2>Quick connections</h2>
+              <p>Verified IPS coordinators for scholarships, TC, and student wellbeing.</p>
+            </div><button class="quiet-link" data-view="support" data-scroll="connections">See all contacts
+              <span>→</span></button>
+          </div>
+          <div class="contact-grid">
+            <article class="contact-card searchable"
+              data-search="scholarship fees financial aid welfare contact narendra 7415333170"><span
+                class="contact-icon orange-soft">🎓</span>
+              <div class="contact-main"><span class="contact-type">SCHOLARSHIPS &amp; FEES</span>
+                <h3>Mr. Narendra</h3>
+                <p>Scholarship Office · +91 74153 33170</p><small>Hours: 11:00 AM–1:00 PM &amp; 2:00–3:30 PM</small>
+              </div><button class="contact-arrow" aria-label="View scholarship contact" data-view="support"
+                data-scroll="connections">↗</button>
+            </article>
+            <article class="contact-card searchable" data-search="tc transcripts certificates academic records snehika shrivastav 9407567452">
+              <span class="contact-icon blue-soft">▤</span>
+              <div class="contact-main"><span class="contact-type">TC &amp; ACADEMIC RECORDS</span>
+                <h3>Mrs. Snehika Shrivastav</h3>
+                <p>TC &amp; Records Office · +91 94075 67452</p><small>Hours: [Days, time]</small>
+              </div><button class="contact-arrow" aria-label="View academic records contact" data-view="support"
+                data-scroll="connections">↗</button>
+            </article>
+            <article class="contact-card searchable" data-search="health counselling wellness atul kaushik m pharm phd 8718805016"><span
+                class="contact-icon purple-soft">♡</span>
+              <div class="contact-main"><span class="contact-type">HEALTH &amp; WELLBEING</span>
+                <h3>Dr. Atul Kaushik</h3>
+                <p>M. Pharm, Ph.D. · 8718805016</p><small>Wellness Centre · IPS Campus</small>
+              </div><button class="contact-arrow" aria-label="View wellbeing contact" data-view="support"
+                data-scroll="connections">↗</button>
+            </article>
+          </div>
+
+          <div class="overview-forms-strip">
+            <div>
+              <span class="place-label">PRINTABLE OFFICIAL FORMS &amp; PDFs</span>
+              <h3>Download or print campus forms</h3>
+            </div>
+            <div class="overview-forms-links">
+              <a class="button button-orange btn-sm" href="hostel-admission-form.html" target="_blank" rel="noopener">Hostel Form ↗</a>
+              <a class="button button-navy btn-sm" href="sports-joining-form.html" target="_blank" rel="noopener">Sports Joining Form ↗</a>
+              <a class="button button-navy btn-sm" href="scholarship-documents-form.html" target="_blank" rel="noopener">Scholarship Docs ↗</a>
+              <a class="button button-navy btn-sm" href="anti-ragging-terms-form.html" target="_blank" rel="noopener">Anti-Ragging T&amp;C ↗</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="buildings" aria-labelledby="buildings-title">
+          <div class="page-heading">
+            <p class="eyebrow">GET TO KNOW YOUR SURROUNDINGS</p>
+            <h1 id="buildings-title">Campus buildings</h1>
+            <p>Explore academic blocks, libraries, sports facilities and student spaces across the 80-acre IPS Gwalior campus.</p>
+          </div>
+          <div class="feature-strip"><span class="feature-icon">▦</span>
+            <div><strong>Your campus, made easier to navigate</strong>
+              <p>Select any building to view details, timings and location on the campus map.</p>
+            </div><button class="button button-orange" data-view="map">Open campus map ↗</button>
+          </div>
+          <div class="filter-row"><span>EXPLORE PLACES</span>
+            <div class="chips"><button class="chip selected" data-filter="all">All places</button><button class="chip"
+                data-filter="learning">Learning</button><button class="chip" data-filter="services">Student
+                services</button><button class="chip" data-filter="life">Campus life</button></div>
+          </div>
+          <div class="place-grid" id="building-list"></div>
+        </section>
+
+        <section class="view" id="academics" aria-labelledby="academics-title">
+          <div class="page-heading">
+            <p class="eyebrow">LEARN, CONNECT, TAKE PART</p>
+            <h1 id="academics-title">Academics &amp; student life</h1>
+            <p>Explore degrees, academic achievements, campus recruiters, contacts, clubs and events.</p>
+          </div>
+          <div class="academics-jump" aria-label="Jump to academics sections">
+            <button type="button" data-scroll="courses">Courses &amp; degrees</button>
+            <button type="button" data-scroll="achievements">Achievements</button>
+            <button type="button" data-scroll="recruiters">Recruiters</button>
+            <button type="button" data-view="support" data-scroll="connections">Quick connections</button>
+            <button type="button" data-scroll="clubs">Clubs</button>
+            <button type="button" data-scroll="events">Events</button>
+          </div>
+          <div class="section-heading inner-heading" id="courses">
+            <div>
+              <p class="eyebrow">ACADEMIC PROGRAMS · IPS GWALIOR</p>
+              <h2>Courses &amp; degrees</h2>
+              <p>Verified degree and diploma programs with official intake capacity, duration and eligibility.</p>
+            </div><span class="section-count">18 PROGRAMS · 5 STREAMS</span>
+          </div>
+          <div class="feature-strip"><span class="feature-icon">🎓</span>
+            <div><strong>Three constituent colleges, one campus</strong>
+              <p>Affiliated to RGPV Bhopal and Jiwaji University, Gwalior · Approved by AICTE, PCI, NCTE &amp; DTE M.P.</p>
+            </div><button class="button button-orange" type="button" data-view="buildings">View campus blocks ↗</button>
+          </div>
+          <div class="filter-row"><span>BROWSE BY STREAM</span>
+            <div class="chips course-chips">
+              <button class="chip course-chip selected" type="button" data-course-filter="all">All programs</button>
+              <button class="chip course-chip" type="button" data-course-filter="engineering">Engineering</button>
+              <button class="chip course-chip" type="button" data-course-filter="pharmacy">Pharmacy</button>
+              <button class="chip course-chip" type="button" data-course-filter="education">Education</button>
+              <button class="chip course-chip" type="button" data-course-filter="management">Management &amp; Commerce</button>
+              <button class="chip course-chip" type="button" data-course-filter="science">Computer &amp; Science</button>
+            </div>
+          </div>
+          <div class="course-grid" id="course-list"></div>
+
+          <div class="section-heading inner-heading" id="achievements">
+            <div>
+              <p class="eyebrow">RECOGNITIONS, RANKS &amp; RESEARCH</p>
+              <h2>Academic achievements</h2>
+              <p>Verified accreditations, university toppers, GATE selections, published patents and industry MoUs from ipsgwalior.org.</p>
+            </div><span class="section-count">12 HIGHLIGHTS</span>
+          </div>
+          <div class="filter-row"><span>FILTER ACHIEVEMENTS</span>
+            <div class="chips achievement-chips">
+              <button class="chip achievement-chip selected" type="button" data-achievement-filter="all">All highlights</button>
+              <button class="chip achievement-chip" type="button" data-achievement-filter="accreditation">Accreditations &amp; Ranks</button>
+              <button class="chip achievement-chip" type="button" data-achievement-filter="toppers">Toppers &amp; Exams</button>
+              <button class="chip achievement-chip" type="button" data-achievement-filter="research">Research &amp; Patents</button>
+              <button class="chip achievement-chip" type="button" data-achievement-filter="mous">MoUs &amp; Honours</button>
+            </div>
+          </div>
+          <div class="achievement-grid" id="achievement-list"></div>
+
+          <div class="section-heading inner-heading" id="recruiters">
+            <div>
+              <p class="eyebrow">TRAINING &amp; PLACEMENT CELL</p>
+              <h2>Our recruiters</h2>
+              <p>Companies, research organisations and public-sector recruiters listed across ipsgwalior.org placement &amp; T&amp;P pages.</p>
+            </div><span class="section-count">80+ RECRUITERS</span>
+          </div>
+          <div class="feature-strip"><span class="feature-icon">💼</span>
+            <div><strong>IPS Training &amp; Placement Cell &amp; Finishing School (est. 2011)</strong>
+              <p>Campus drives, live project work centres (M/S SNS Systems &amp; Garuda Aerospace), and documented packages up to 12 LPA (Jaro Education) &amp; 10 LPA (Byju's).</p>
+            </div><a class="button button-orange" href="https://ipsgwalior.org/CompanyVisited.php" target="_blank" rel="noopener">Official recruiters page ↗</a>
+          </div>
+          <div class="filter-row"><span>FILTER BY SECTOR</span>
+            <div class="chips recruiter-chips">
+              <button class="chip recruiter-chip selected" type="button" data-recruiter-filter="all">All sectors</button>
+              <button class="chip recruiter-chip" type="button" data-recruiter-filter="it">IT &amp; Software</button>
+              <button class="chip recruiter-chip" type="button" data-recruiter-filter="core">Core, Auto &amp; Infra</button>
+              <button class="chip recruiter-chip" type="button" data-recruiter-filter="pharma">Pharma &amp; Healthcare</button>
+              <button class="chip recruiter-chip" type="button" data-recruiter-filter="finance">Management &amp; Finance</button>
+              <button class="chip recruiter-chip" type="button" data-recruiter-filter="edtech">EdTech &amp; Defence</button>
+            </div>
+          </div>
+          <div class="recruiter-grid" id="recruiter-list"></div>
+          <div class="section-heading inner-heading" id="clubs">
+            <div>
+              <p class="eyebrow">FIND YOUR PEOPLE</p>
+              <h2>Clubs & societies</h2>
+              <p>Discover interests, meet friends and build something together.</p>
+            </div>
+          </div>
+          <div class="club-grid">
+            <article class="club-card searchable" data-search="technology coding robotics club"><span>⌘</span>
+              <h3>Technology & Innovation</h3>
+              <p>[Add club description, meeting time and joining link.]</p><button class="quiet-link"
+                data-view="academics" data-scroll="join">How to join →</button>
+            </article>
+            <article class="club-card searchable" data-search="arts music dance theatre culture club"><span>✧</span>
+              <h3>Arts & Culture</h3>
+              <p>[Add club description, meeting time and joining link.]</p><button class="quiet-link"
+                data-view="academics" data-scroll="join">How to join →</button>
+            </article>
+            <article class="club-card searchable" data-search="volunteer environment community club"><span>♡</span>
+              <h3>Community & Volunteering</h3>
+              <p>[Add club description, meeting time and joining link.]</p><button class="quiet-link"
+                data-view="academics" data-scroll="join">How to join →</button>
+            </article>
+          </div>
+          <div class="section-heading inner-heading" id="events">
+            <div>
+              <p class="eyebrow">HAPPENING AROUND CAMPUS</p>
+              <h2>Ongoing events</h2>
+              <p>Keep this section updated with current events and dates.</p>
+            </div><span class="section-count">CAMPUS CALENDAR</span>
+          </div>
+          <div class="event-grid">
+            <article class="event-card searchable" data-search="event orientation welcome students">
+              <div class="event-date"><b>[DD]</b><span>[MON]</span></div>
+              <div><span class="place-label">WELCOME & COMMUNITY</span>
+                <h3>[New student orientation]</h3>
+                <p>[Time] · [Venue]</p>
+              </div><span class="event-arrow">↗</span>
+            </article>
+            <article class="event-card searchable" data-search="event workshop seminar learning">
+              <div class="event-date event-date-sand"><b>[DD]</b><span>[MON]</span></div>
+              <div><span class="place-label">LEARNING & IDEAS</span>
+                <h3>[Campus workshop or seminar]</h3>
+                <p>[Time] · [Venue]</p>
+              </div><span class="event-arrow">↗</span>
+            </article>
+          </div>
+          <div class="join-panel" id="join">
+            <div><span class="banner-label dark-label"><i></i> GET INVOLVED</span>
+              <h2>Want to join?</h2>
+              <p>Choose a club, team or campus group. Add your real sign-up details here so new students know exactly
+                what to do next.</p>
+            </div>
+            <div class="join-actions"><button class="button button-orange" data-scroll="clubs">Browse clubs
+                <span>↗</span></button><a class="button button-navy" href="mailto:student.activities@example.edu">Ask
+                about joining <span>→</span></a></div>
+          </div>
+        </section>
+
+        <section class="view" id="dignitaries" aria-labelledby="dignitaries-title">
+          <div class="page-heading">
+            <p class="eyebrow">LEADERSHIP, FACULTY &amp; CAMPUS STAFF</p>
+            <h1 id="dignitaries-title">Dignitaries &amp; staff directory</h1>
+            <p>Executive management, directors, principals, department heads, teaching faculty, librarians, sports officers and campus committee staff across IPS Group of Colleges.</p>
+          </div>
+          <div class="feature-strip dig-toolbar"><span class="feature-icon">✦</span>
+            <div><strong>Find any member across all colleges</strong>
+              <p>Filter by college/wing or search by name, designation, department, or subject.</p>
+            </div>
+            <label class="dig-search-wrap" for="dignitarySearch">
+              <span>⌕</span>
+              <input id="dignitarySearch" type="search" placeholder="Filter by name, dept, qualification…" autocomplete="off">
+            </label>
+          </div>
+          <div class="filter-row"><span>BROWSE DIRECTORY</span>
+            <div class="chips dignitary-chips">
+              <button class="chip dignitary-chip selected" type="button" data-dig-filter="all">All members</button>
+              <button class="chip dignitary-chip" type="button" data-dig-filter="exec">Executive Mgmt.</button>
+              <button class="chip dignitary-chip" type="button" data-dig-filter="heads">Principals &amp; Heads</button>
+              <button class="chip dignitary-chip" type="button" data-dig-filter="ctm">Engineering (IPS-CTM)</button>
+              <button class="chip dignitary-chip" type="button" data-dig-filter="mba">MBA</button>
+              <button class="chip dignitary-chip" type="button" data-dig-filter="pharmacy">Pharmacy</button>
+              <button class="chip dignitary-chip" type="button" data-dig-filter="ips">IPS &amp; Education</button>
+              <button class="chip dignitary-chip" type="button" data-dig-filter="staff">Library, Sports &amp; Staff</button>
+            </div>
+          </div>
+          <div id="dignitaries-tiers"></div>
+          <div class="section-heading inner-heading" id="governing-bodies">
+            <div>
+              <p class="eyebrow">STATUTORY GOVERNANCE</p>
+              <h2>Governing bodies &amp; external nominees</h2>
+              <p>University, AICTE, DTE, RGPV, Higher Education representatives and trust members across all 6 governing bodies.</p>
+            </div><span class="section-count">6 GOVERNING BODIES</span>
+          </div>
+          <div class="gov-grid" id="governing-bodies-list"></div>
+        </section>
+
+        <section class="view" id="support" aria-labelledby="support-title">
+          <div class="page-heading">
+            <p class="eyebrow">STUDENT WELFARE &amp; SAFETY</p>
+            <h1 id="support-title">Student support</h1>
+            <p>Quick connections for scholarships, TC, hostel, wellbeing, and the IPS Anti-Ragging Squad.</p>
+          </div>
+
+          <div class="section-heading inner-heading" id="connections">
+            <div>
+              <p class="eyebrow">ASK THE RIGHT PERSON</p>
+              <h2>Quick connections</h2>
+              <p>Verified department contacts, office timings, and downloadable official forms.</p>
+            </div>
+            <span class="section-count">04 CAMPUS DESKS</span>
+          </div>
+
+          <div class="connection-list">
+            <article class="connection-card searchable"
+              data-search="scholarship financial aid fee concession coordinator application narendra 7415333170 sc st obc documents">
+              <div class="connection-mark">🎓</div>
+              <div class="connection-info">
+                <span class="place-label">SCHOLARSHIPS &amp; FINANCIAL AID</span>
+                <h3>Mr. Narendra</h3>
+                <p>Student Welfare &amp; Scholarship Office · IPS-CTM Campus</p>
+                <div class="connection-tags">
+                  <a class="conn-phone-chip" href="tel:+917415333170">📞 +91 74153 33170</a>
+                  <span>🕒 11:00 AM – 1:00 PM &amp; 2:00 PM – 3:30 PM</span>
+                  <span class="conn-email-slot">✉ [Email]</span>
+                </div>
+                <div class="connection-actions">
+                  <a class="button button-orange btn-sm" href="scholarship-documents-form.html" target="_blank" rel="noopener">Scholarship Documents PDF ↗</a>
+                  <a class="button button-navy btn-sm" href="scholarship-documents-form.html" download="IPS-Scholarship-Documents.html">Download Checklist ↓</a>
+                </div>
+              </div>
+              <span class="connection-number">01</span>
+            </article>
+
+            <article class="connection-card searchable"
+              data-search="tc transfer certificate transcript marksheet certificates academic records snehika shrivastav 9407567452">
+              <div class="connection-mark">▤</div>
+              <div class="connection-info">
+                <span class="place-label">TC, TRANSCRIPTS &amp; CERTIFICATES</span>
+                <h3>Mrs. Snehika Shrivastav</h3>
+                <p>Academic Records &amp; TC Office · IPS Campus</p>
+                <div class="connection-tags">
+                  <a class="conn-phone-chip" href="tel:+919407567452">📞 +91 94075 67452</a>
+                  <span>🕒 [Days, time]</span>
+                  <span class="conn-email-slot">✉ [Email]</span>
+                </div>
+              </div>
+              <span class="connection-number">02</span>
+            </article>
+
+            <article class="connection-card searchable"
+              data-search="hostel room warden accommodation residential life boys rahul khanna 7989271914 assistant professor form">
+              <div class="connection-mark">⌂</div>
+              <div class="connection-info">
+                <span class="place-label">HOSTEL &amp; ACCOMMODATION</span>
+                <h3>Mr. Rahul Khanna</h3>
+                <p>Assistant Professor and Hostel Warden · Boys Hostel Office, IPS Campus</p>
+                <div class="connection-tags">
+                  <a class="conn-phone-chip" href="tel:7989271914">📞 7989271914</a>
+                  <span>🕒 Mon–Sat, 9:00 AM – 5:00 PM</span>
+                </div>
+                <div class="connection-actions">
+                  <a class="button button-orange btn-sm" href="hostel-admission-form.html" target="_blank" rel="noopener">Hostel Joining Form ↗</a>
+                  <a class="button button-navy btn-sm" href="hostel-admission-form.html" download="IPS-Hostel-Admission-Form.html">Download Form ↓</a>
+                </div>
+              </div>
+              <span class="connection-number">03</span>
+            </article>
+
+            <article class="connection-card searchable" data-search="health counselling wellness confidential clinic atul kaushik m pharm phd 8718805016">
+              <div class="connection-mark">♡</div>
+              <div class="connection-info">
+                <span class="place-label">HEALTH &amp; WELLBEING</span>
+                <h3>Dr. Atul Kaushik</h3>
+                <p>M. Pharm, Ph.D. · Wellness Centre, IPS Campus</p>
+                <div class="connection-tags">
+                  <a class="conn-phone-chip" href="tel:8718805016">📞 8718805016</a>
+                  <span>🕒 Campus Wellness Hours</span>
+                </div>
+              </div>
+              <span class="connection-number">04</span>
+            </article>
+          </div>
+
+          <!-- ANTI-RAGGING SQUAD & T&C SECTION -->
+          <div class="section-heading inner-heading" id="anti-ragging">
+            <div>
+              <p class="eyebrow">ZERO-TOLERANCE CAMPUS SAFETY</p>
+              <h2>Anti-Ragging Squad</h2>
+              <p>IPS College of Technology &amp; Management, Gwalior — contact any squad member immediately for help or reporting.</p>
+            </div>
+            <span class="section-count" id="squadCountBadge">12 MEMBERS</span>
+          </div>
+
+          <div class="ragging-banner">
+            <div class="ragging-banner-copy">
+              <span class="banner-label"><i></i> UGC &amp; INSTITUTE ZERO-TOLERANCE POLICY</span>
+              <h3>Ragging is strictly prohibited on campus, in hostels &amp; buses.</h3>
+              <p>Need urgent help? Call Chairperson <strong>Mr. Raju Sharma (9826195010)</strong> or any member below. Read and print the official Anti-Ragging Terms &amp; Undertaking PDF.</p>
+              <div class="sports-hero-actions">
+                <a class="button button-orange" href="anti-ragging-terms-form.html" target="_blank" rel="noopener">Print / View Anti-Ragging T&amp;C PDF ↗</a>
+                <a class="button button-ghost-light" href="anti-ragging-terms-form.html" download="IPS-Anti-Ragging-Terms.html">Download T&amp;C ↓</a>
+              </div>
+            </div>
+            <div class="ragging-shield" aria-hidden="true">🛡</div>
+          </div>
+
+          <div class="filter-row squad-filters" role="group" aria-label="Filter anti-ragging squad by college">
+            <button class="chip squad-chip selected" type="button" data-squad-filter="all">All Squad (12)</button>
+            <button class="chip squad-chip" type="button" data-squad-filter="ctm">CTM (5)</button>
+            <button class="chip squad-chip" type="button" data-squad-filter="pharmacy">Pharmacy (4)</button>
+            <button class="chip squad-chip" type="button" data-squad-filter="education">Education (3)</button>
+          </div>
+
+          <!-- Squad cards rendered dynamically from antiRaggingSquad[] in script.js -->
+          <div class="squad-grid" id="squadGrid"></div>
+
+          <div class="ragging-rules-strip">
+            <div>
+              <span class="place-label">CORE ANTI-RAGGING RULES</span>
+              <h3>Zero-Tolerance Conduct &amp; Confidentiality</h3>
+              <p>All complaints are investigated immediately with strict complainant confidentiality. Proven ragging results in suspension, expulsion, hostel cancellation, and FIR under UGC norms.</p>
+            </div>
+            <a class="button button-navy" href="anti-ragging-terms-form.html" target="_blank" rel="noopener">Open Written T&amp;C PDF ↗</a>
+          </div>
+        </section>
+
+        <section class="view" id="sports" aria-labelledby="sports-title">
+          <div class="page-heading">
+            <p class="eyebrow">PLAY, TRAIN, COMPETE</p>
+            <h1 id="sports-title">Sports &amp; athletics</h1>
+            <p>Explore 12 campus sports, meet our 3 sports faculty members, and check how to join, gear requirements, and rules.</p>
+          </div>
+
+          <div class="sports-hero">
+            <div class="sports-hero-copy">
+              <span class="banner-label"><i></i> IPS DEPARTMENT OF PHYSICAL EDUCATION &amp; SPORTS</span>
+              <h2>Train with champions.<br>Play across 12 disciplines.</h2>
+              <p>Led by our HOD, Sports Officer, and NIS-certified national medalist coach — tap any sport card for joining steps, how to play, required gear, and batch timings.</p>
+              <div class="sports-hero-stats" aria-label="Sports highlights">
+                <div><strong>12</strong><span>Campus Sports</span></div>
+                <div><strong>03</strong><span>Sports Faculty</span></div>
+                <div><strong>11+ Yrs</strong><span>NIS Coaching</span></div>
+                <div><strong>Aug–Mar</strong><span>Trial Season</span></div>
+              </div>
+              <div class="sports-hero-actions">
+                <button class="button button-orange" type="button" data-scroll="sports-directory">Browse 12 Sports <span>↓</span></button>
+                <button class="button button-ghost-light" type="button" data-scroll="sports-coaches">Sports Leadership</button>
+                <button class="button button-ghost-light" type="button" data-scroll="sports-guide">Joining &amp; Terms</button>
+              </div>
+            </div>
+            <div class="sports-hero-visual" aria-hidden="true">
+              <div class="hero-ring hero-ring--outer"></div>
+              <div class="hero-ring hero-ring--inner"></div>
+              <div class="hero-emblem"><span>◉</span><small>IPS ATHLETICS</small></div>
+            </div>
+          </div>
+
+          <!-- SECTION 1: 3 SPORTS TEACHERS -->
+          <div class="section-heading inner-heading" id="sports-coaches">
+            <div>
+              <p class="eyebrow">DEPARTMENT LEADERSHIP &amp; COACHING</p>
+              <h2>Sports faculty &amp; mentors</h2>
+              <p>Direct leadership overseeing physical education, daily training batches, and inter-college squads.</p>
+            </div>
+            <span class="section-count">03 SPORTS FACULTY</span>
+          </div>
+          <!-- Coach cards are rendered from sportsTeachers[] in script.js -->
+          <div class="coach-grid" id="coachGrid"></div>
+
+          <!-- SECTION 2: 12 CLICKABLE SPORT CARDS -->
+          <div class="section-heading inner-heading" id="sports-directory">
+            <div>
+              <p class="eyebrow">CLICK ANY CARD FOR FULL DETAILS</p>
+              <h2>Campus sports directory</h2>
+              <p>Open any sport to see how to play, how to join, required equipment, college benefits, and coach contacts.</p>
+            </div>
+            <span class="section-count" id="sportCountBadge">12 SPORTS</span>
+          </div>
+
+          <div class="filter-row sport-filters" role="group" aria-label="Filter sports by category">
+            <button class="chip sport-chip selected" type="button" data-sport-filter="all">All sports (12)</button>
+            <button class="chip sport-chip" type="button" data-sport-filter="racket-cue">Racket &amp; Cue (5)</button>
+            <button class="chip sport-chip" type="button" data-sport-filter="field-court">Field &amp; Court (4)</button>
+            <button class="chip sport-chip" type="button" data-sport-filter="precision-mind">Combat, Precision &amp; Mind (3)</button>
+          </div>
+          <!-- Sport cards are rendered from collegeSports[] in script.js -->
+          <div class="sport-grid" id="sportGrid"></div>
+
+          <!-- SECTION 3: HOW TO JOIN & TERMS AND CONDITIONS COLUMNS -->
+          <div class="section-heading inner-heading" id="sports-guide">
+            <div>
+              <p class="eyebrow">OPERATIONS &amp; GUIDELINES</p>
+              <h2>How to join &amp; terms and conditions</h2>
+              <p>Written application forms, college representation benefits, practice timings, and official guidelines.</p>
+            </div>
+            <span class="section-count">STUDENT HANDBOOK</span>
+          </div>
+
+          <div class="sports-columns-grid">
+            <!-- LEFT COLUMN: HOW TO JOIN + WHAT YOU GET (KEPT AS IS) -->
+            <article class="sports-guide-card sports-join-col searchable"
+              data-search="how to join sports registration process form trial benefits kit college provides">
+              <div class="guide-col-header">
+                <span class="place-label">WRITTEN APPLICATION &amp; TRIALS</span>
+                <h3>How to join campus sports</h3>
+                <p>Download and print the official IPS Sports Joining Form, fill in your details, and submit it at the Sports Office for selection trials.</p>
+              </div>
+
+              <div class="sports-written-summary">
+                <p><strong>1. Proper Sports Uniform:</strong> Mandatory sports wear (<em>lower, t-shirt, or shorts</em>) &amp; non-marking shoes.</p>
+                <p><strong>2. Registration Through Trials:</strong> All entries happen via scheduled sport trials with your own personal equipment.</p>
+                <p><strong>3. Personal Coaching:</strong> Separate coaching requires a separate fee; regular college trials follow campus guidelines.</p>
+                <p><strong>4. Faculty Contacts:</strong> Mr. Vinay Kumar Yadav (<strong>8821966600</strong>) · Mr. Vikram Singh Tomar (<strong>831918830</strong>) · HOD Mr. Bharatendu Sharma</p>
+              </div>
+
+              <div class="sports-form-actions">
+                <a class="button button-orange" href="sports-joining-form.html" target="_blank" rel="noopener">Print / View Form ↗</a>
+                <a class="button button-navy" href="sports-joining-form.html" download="IPS-Sports-Joining-Form.html">Download Form ↓</a>
+              </div>
+
+              <div class="college-perks-box">
+                <span class="place-label">WHAT YOU GET FROM THE COLLEGE</span>
+                <div class="perks-mini-grid">
+                  <div><strong>Nodal → State → All-India</strong><span>Govt.-guided MP West Zone &amp; national pathway</span></div>
+                  <div><strong>Half-Sponsored Trips</strong><span>Outstation tournament travel is 50% college-sponsored</span></div>
+                  <div><strong>College Trophy Cabinet</strong><span>All team/individual trophies are placed in the college</span></div>
+                  <div><strong>Multi-Sport Access</strong><span>College players get to attend other campus sports</span></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- RIGHT COLUMN: TERMS & CONDITIONS (CURATED & COMPACT) -->
+            <article class="sports-guide-card sports-terms-col searchable"
+              data-search="terms and conditions rules discipline attendance shoes kit practice timing 2 to 4 august march mid season coaching fee">
+              <div class="guide-col-header">
+                <span class="place-label">CAMPUS GUIDELINES</span>
+                <h3>Terms &amp; conditions</h3>
+                <p>Essential rules, timings, and eligibility for every sports student.</p>
+              </div>
+
+              <div class="terms-curated-grid">
+                <div class="term-tile">
+                  <span class="term-pill term-pill--orange">ATTIRE &amp; GEAR</span>
+                  <strong>Uniform &amp; Own Equipment</strong>
+                  <p>Wear proper sports wear (<em>lower, t-shirt, or shorts</em>) and bring your own equipment; non-marking shoes on wooden courts.</p>
+                </div>
+                <div class="term-tile">
+                  <span class="term-pill term-pill--navy">TIMING &amp; TRIALS</span>
+                  <strong>Aug–Mar Season &amp; Hours</strong>
+                  <p>Practice runs <strong>whole day</strong> or <strong>2:00 – 4:00 PM</strong>. Selection trials take place from <strong>August to March</strong>.</p>
+                </div>
+                <div class="term-tile">
+                  <span class="term-pill term-pill--teal">MID-SEASON &amp; FEE</span>
+                  <strong>In-Between Entry &amp; Coaching</strong>
+                  <p>To join in between, contact Sports Faculty. Separate / personal coaching carries a separate fee.</p>
+                </div>
+                <div class="term-tile">
+                  <span class="term-pill term-pill--slate">ID &amp; CONDUCT</span>
+                  <strong>75% Attendance &amp; Safety</strong>
+                  <p>College ID &amp; medical fitness mandatory; 75% practice attendance and equipment care required.</p>
+                </div>
+                <div class="term-tile term-tile--wide">
+                  <span class="term-pill term-pill--gold">TOURNAMENT PATHWAY</span>
+                  <strong>Govt. Rules · 50% Sponsored Trips · College Trophies</strong>
+                  <p><strong>1st Nodal → 2nd State → 3rd MP West Zone / All-India</strong> follow Govt. guidelines. Trips are half-sponsored (50%) and trophies stay in the college.</p>
+                </div>
+              </div>
+
+              <div class="operations-box">
+                <span class="place-label">QUICK SCHEDULE &amp; FACULTY CONTACTS</span>
+                <div class="ops-rows">
+                  <div><strong>Practice Hours</strong><span>Whole day or 2:00 PM – 4:00 PM</span></div>
+                  <div><strong>Trials Duration</strong><span>August – March (Mid-season: contact faculty)</span></div>
+                  <div><strong>Faculty Desk</strong><span>8821966600 (Vinay Sir) · 831918830 (Vikram Sir)</span></div>
+                </div>
+              </div>
+
+              <div class="sports-form-actions">
+                <a class="button button-orange" href="sports-terms-form.html" target="_blank" rel="noopener">Print / View Terms Form ↗</a>
+                <a class="button button-navy" href="sports-terms-form.html" download="IPS-Sports-Terms-Form.html">Download Terms ↓</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- SECTION 4: ANNUAL SPORTS CALENDAR -->
+          <div class="section-heading inner-heading">
+            <div>
+              <p class="eyebrow">SEASONAL TOURNAMENTS</p>
+              <h2>Annual sports calendar</h2>
+              <p>Inter-department and inter-college events hosted across the academic year.</p>
+            </div>
+            <span class="section-count">CAMPUS SCHEDULE</span>
+          </div>
+          <div class="sport-calendar-card">
+            <table class="sport-calender">
+              <thead>
+                <tr>
+                  <th>S.No.</th>
+                  <th>Sport / Event</th>
+                  <th>Month</th>
+                  <th>Venue</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>01</td><td>Swimming &amp; Aquatics</td><td>July</td><td>Swimming Pool</td></tr>
+                <tr><td>02</td><td>Basketball</td><td>August</td><td>Indoor Stadium</td></tr>
+                <tr><td>03</td><td>Badminton &amp; Squash</td><td>September</td><td>Indoor Stadium Courts</td></tr>
+                <tr><td>04</td><td>Chess, Table Tennis &amp; Billiards</td><td>October</td><td>Indoor Recreation Hall</td></tr>
+                <tr><td>05</td><td>Volleyball &amp; Lawn Tennis</td><td>November</td><td>Outdoor Courts</td></tr>
+                <tr><td>06</td><td>Boxing &amp; 10m Shooting</td><td>November</td><td>Combat &amp; Shooting Wing</td></tr>
+                <tr><td>07</td><td>Football</td><td>December</td><td>Football Field</td></tr>
+                <tr><td>08</td><td>Cricket</td><td>January</td><td>Cricket Ground</td></tr>
+                <tr><td>09</td><td>Annual Sports Meet</td><td>February</td><td>Main Sports Complex</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="sports-contact" id="sports-contact">
+            <div class="sports-contact-icon">✳</div>
+            <div><span class="place-label">SPORTS OFFICE DESK</span>
+              <h3>Indoor Stadium &amp; Sports Complex</h3>
+              <p>Ground Floor Sports Office · Whole day &amp; 2:00–4:00 PM coaching · Bring your College ID to register</p>
+            </div>
+            <a class="button button-orange" href="sports-joining-form.html" target="_blank" rel="noopener">How to Join PDF ↗</a>
+            <button class="button button-navy" type="button" data-view="map" data-destination="Indoor Stadium &amp; Sports Complex">Locate Sports Complex ↗</button>
+          </div>
+        </section>
+
+        <section class="view" id="hostel" aria-labelledby="hostel-title">
+          <div class="page-heading">
+            <p class="eyebrow">YOUR HOME ON CAMPUS</p>
+            <h1 id="hostel-title">Hostel & dining</h1>
+            <p>Useful information for residential students—from facilities to meal times.</p>
+          </div>
+          <div class="hostel-banner"><span class="hostel-sun">☼</span>
+            <div><span class="banner-label dark-label"><i></i> SETTLE IN, FEEL AT HOME</span>
+              <h2>A little help for everyday living.</h2>
+              <p>Update these sample details with your current hostel rules and contacts.</p>
+            </div>
+          </div>
+          <div class="section-heading inner-heading">
+            <div>
+              <p class="eyebrow">HOSTEL ESSENTIALS</p>
+              <h2>Facilities & support</h2>
+            </div>
+          </div>
+          <div class="hostel-grid">
+            <article class="hostel-card searchable"
+              data-search="hostel facilities boys only 1st year 2nd year separate room wifi breakfast lunch dinner fresh meals laundry not available warden 24/7 electricity">
+              <span>⌂</span>
+              <h3>Hostel facilities</h3>
+              <ul class="hostel-list">
+                <li><strong>Boys-only hostel:</strong> Accommodation available exclusively for male students.</li>
+                <li><strong>Separate rooms:</strong> Dedicated separate rooms for 1st-year and 2nd-year students.</li>
+                <li><strong>Wi-Fi facility:</strong> Campus Wi-Fi access available in the hostel.</li>
+                <li><strong>Fresh daily meals:</strong> Breakfast, lunch, and dinner made freshly every day.</li>
+                <li><strong>Laundry service:</strong> Not available on campus.</li>
+                <li><strong>Warden allocated:</strong> Dedicated faculty warden assigned for student support.</li>
+                <li><strong>24/7 electricity:</strong> Continuous round-the-clock power supply.</li>
+              </ul>
+            </article>
+
+            <article class="hostel-card searchable"
+              data-search="hostel warden faculty contact help rahul khanna assistant professor 7989271914 office hours">
+              <span>☏</span>
+              <h3>Who can help?</h3>
+              <div class="warden-box">
+                <p class="warden-name"><strong>Faculty Warden:</strong> Mr. Rahul Khanna</p>
+                <ul class="hostel-list">
+                  <li><strong>Designation:</strong> Assistant Professor and Hostel Warden</li>
+                  <li><strong>Contact:</strong> <a href="tel:7989271914">7989271914</a></li>
+                  <li><strong>Office hours:</strong> Mon–Sat, 9:00 AM – 5:00 PM</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="hostel-card searchable"
+              data-search="hostel want to join admission form downloadable print warden contact rahul khanna 7989271914">
+              <span>✓</span>
+              <h3>Want to join?</h3>
+              <p>Download and print the official IPS Group of Colleges Hostel Admission Form, fill in your details, and submit it to the Hostel Warden.</p>
+              <div class="hostel-contact-box">
+                <strong>Warden Contact:</strong> Mr. Rahul Khanna<br>
+                <span>Assistant Professor and Hostel Warden</span><br>
+                <span>☏ <a href="tel:7989271914">7989271914</a> · 🕒 Mon–Sat, 9:00 AM – 5:00 PM</span>
+              </div>
+              <div class="hostel-actions">
+                <a class="button button-orange" href="hostel-admission-form.html" target="_blank" rel="noopener">Print / View Form ↗</a>
+                <a class="button button-navy" href="hostel-admission-form.html" download="IPS-Hostel-Admission-Form.html">Download Form ↓</a>
+              </div>
+            </article>
+
+            <article class="hostel-card searchable"
+              data-search="hostel safety security cctv guards anti ragging emergency fire first aid">
+              <span>🛡</span>
+              <h3>Safety and Security</h3>
+              <ul class="hostel-list">
+                <li><strong>24/7 guards &amp; CCTV:</strong> Round-the-clock gate security and CCTV monitoring in common areas and corridors.</li>
+                <li><strong>Entry/exit &amp; ID check:</strong> Mandatory student ID verification and movement register at the hostel gate.</li>
+                <li><strong>Anti-ragging &amp; visitors:</strong> Strict zero-tolerance anti-ragging policy with regulated visitor access.</li>
+                <li><strong>Fire &amp; first aid:</strong> Fire extinguishers and essential first-aid kits available on premises.</li>
+                <li><strong>Warden emergency support:</strong> Immediate assistance through the allocated Hostel Warden.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="section-heading inner-heading" id="cafeteria">
+            <div>
+              <p class="eyebrow">GOOD FOOD, GOOD COMPANY</p>
+              <h2>Cafeteria &amp; mess menu</h2>
+              <p>IPS Group of College Hostel weekly mess menu — freshly cooked breakfast, lunch, and dinner every day.</p>
+            </div><span class="section-count">WEEKLY MESS MENU</span>
+          </div>
+          <div class="cafeteria-banner-card">
+            <div class="cafeteria-photo-wrap">
+              <img src="images/buildings/08-cafeteria.jpg" alt="IPS Campus Cafeteria building and courtyard">
+            </div>
+            <div class="cafeteria-copy">
+              <span class="place-label">CAMPUS DINING · CENTRAL COURTYARD</span>
+              <h3>IPS Campus Cafeteria</h3>
+              <p>Hygienic, spacious, and well-ventilated campus cafeteria surrounded by green lawns, serving freshly prepared snacks, tea, and meals near the SBI ATM.</p>
+              <div class="cafeteria-meta">
+                <span>☕ Fresh Snacks &amp; Meals</span>
+                <span>🕒 Open Campus Hours</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-head"><strong>Weekly Mess Schedule (Mon – Sun)</strong><span>✦ Tea served daily at 5:00 PM</span></div>
+            <div class="menu-table">
+              <div class="menu-row menu-labels">
+                <span>DAY</span><span>BREAKFAST</span><span>LUNCH</span><span>DINNER</span>
+              </div>
+              <div class="menu-row"><b>Monday</b><span>Sandwich (2 pcs)</span><span>Dal Chawal, Matha ke Aloo ki Sabzi, Roti, Salad</span><span>Dal Chawal, Sabzi, Roti, Salad</span></div>
+              <div class="menu-row"><b>Tuesday</b><span>Poha &amp; Jalebi</span><span>Dal Chawal, Sabzi, Roti, Salad</span><span>Dal Chawal, Sabzi, Roti, Salad</span></div>
+              <div class="menu-row"><b>Wednesday</b><span>Poori &amp; Aloo Sabzi</span><span>Dal Chawal, Sabzi, Roti, Salad</span><span>Egg Curry / Matar Paneer, Roti, Chawal, Salad</span></div>
+              <div class="menu-row"><b>Thursday</b><span>2 Samosas &amp; 1 Banana</span><span>Chole Chawal, Raita, Roti, Salad</span><span>Dal Chawal, Sabzi, Roti, Salad</span></div>
+              <div class="menu-row"><b>Friday</b><span>Chowmein or Pasta, 2 Bananas</span><span>Kadhi Chawal, Sabzi, Roti, Salad</span><span>Dal Chawal, Sabzi, Roti, Salad</span></div>
+              <div class="menu-row"><b>Saturday</b><span>Poori &amp; Aloo Sabzi</span><span>Rajma Chawal, Sabzi, Roti, Salad</span><span>Dal Chawal, Sabzi, Roti, Salad</span></div>
+              <div class="menu-row"><b>Sunday</b><span>Aloo Paratha &amp; Dahi (Curd)</span><span>Dal Chawal &amp; Chokha</span><span>Matar Paneer, Raita or Mix Dal, Poori, Chawal, Sweet (Mithai), Papad</span></div>
+            </div>
+            <p class="menu-footnote">✳ Note: Evening tea will be served at 5:00 PM. Seasonal vegetables, dals, and sweets will rotate according to availability.</p>
+          </div>
+        </section>
+
+        <section class="view" id="map" aria-labelledby="map-title">
+          <div class="page-heading">
+            <p class="eyebrow">FIND YOUR WAY AROUND</p>
+            <h1 id="map-title">Campus map</h1>
+            <p>Select a building below to highlight its zone on the IPS Gwalior campus layout.</p>
+          </div>
+          <div class="map-layout">
+            <div class="map-controls">
+              <div class="map-control-heading"><span class="map-pin">⌖</span>
+                <div>
+                  <h2>Campus locator</h2>
+                  <p>Shivpuri Link Road, Gwalior - 474001</p>
+                </div>
+              </div>
+              <label class="form-label" for="mapTo">CHOOSE A BUILDING</label>
+              <select id="mapTo">
+                <option value="">Select a campus building…</option>
+                <option value="IPS College of Technology &amp; Management">01 · Engineering (IPS-CTM)</option>
+                <option value="College of Education &amp; IPS Block">02 · Education (IPS Block)</option>
+                <option value="IPS College of Pharmacy">03 · Pharmacy</option>
+                <option value="Department of Management (MBA)">04 · MBA Block</option>
+                <option value="Central Library (IPS-CTM)">05 · Central Library</option>
+                <option value="Indoor Stadium &amp; Sports Complex">06 · Sports Complex</option>
+                <option value="Boys Hostel">07 · Boys Hostel</option>
+                <option value="Campus Cafeteria">08 · Cafeteria</option>
+              </select>
+              <button class="button button-orange full-button" id="findRoute" type="button">Show destination <span>↗</span></button>
+              <a class="button button-navy full-button map-gmaps-link" href="https://maps.app.goo.gl/vm2GPCc6bBrRjVhCA" target="_blank" rel="noopener">Open in Google Maps <span>↗</span></a>
+              <div class="route-message" id="routeMessage">Choose a destination or switch to Live Google Map to navigate IPS Gwalior.</div>
+              <div class="map-tip"><span>✳</span>
+                <p>Switch between the <strong>8-building Campus Layout</strong> and <strong>Live Google Map</strong> using the tabs above the map.</p>
+              </div>
+            </div>
+
+            <div class="map-stage">
+              <div class="map-mode-tabs" role="tablist" aria-label="Campus map view mode">
+                <button class="map-mode-btn selected" type="button" data-map-mode="layout" role="tab" aria-selected="true">Campus Layout (8 Buildings)</button>
+                <button class="map-mode-btn" type="button" data-map-mode="google" role="tab" aria-selected="false">Live Google Map ↗</button>
+              </div>
+
+              <div class="map-art" id="mapLayoutView" aria-label="Sample campus map">
+                <div class="map-top-label"><span>IPS GWALIOR CAMPUS</span><small>80 ACRES</small></div>
+                <div class="map-compass">N<br>↑</div>
+                <div class="map-green green-one"></div>
+                <div class="map-green green-two"></div>
+                <div class="map-road road-one"></div>
+                <div class="map-road road-two"></div>
+                <div class="map-road road-three"></div>
+                <button class="map-building map-b1" type="button" data-map-place="IPS College of Technology &amp; Management"><span>⚙</span><small>ENGINEERING<br>IPS-CTM</small></button>
+                <button class="map-building map-b2" type="button" data-map-place="College of Education &amp; IPS Block"><span>▤</span><small>EDUCATION<br>IPS BLOCK</small></button>
+                <button class="map-building map-b3" type="button" data-map-place="IPS College of Pharmacy"><span>⚕</span><small>PHARMACY<br>BUILDING</small></button>
+                <button class="map-building map-b4" type="button" data-map-place="Department of Management (MBA)"><span>▣</span><small>MBA<br>BLOCK</small></button>
+                <button class="map-building map-b5" type="button" data-map-place="Central Library (IPS-CTM)"><span>▥</span><small>CENTRAL<br>LIBRARY</small></button>
+                <button class="map-building map-b6" type="button" data-map-place="Indoor Stadium &amp; Sports Complex"><span>◉</span><small>SPORTS<br>COMPLEX</small></button>
+                <button class="map-building map-b7" type="button" data-map-place="Boys Hostel"><span>⌂</span><small>BOYS<br>HOSTEL</small></button>
+                <button class="map-building map-b8" type="button" data-map-place="Campus Cafeteria"><span>☕</span><small>CAMPUS<br>CAFETERIA</small></button>
+                <div class="map-legend"><i></i>Building<i class="legend-park"></i>Lawn<i class="legend-road"></i>Road</div>
+              </div>
+
+              <div class="map-google-wrap hidden" id="mapGoogleView">
+                <iframe
+                  id="googleMapFrame"
+                  title="IPS Group of Colleges Gwalior on Google Maps"
+                  src="https://maps.google.com/maps?q=IPS%20College%20of%20Technology%20and%20Management,%20Shivpuri%20Link%20Road,%20Gwalior&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen></iframe>
+                <div class="map-google-bar">
+                  <span>⌖ IPS Group of Colleges, Shivpuri Link Road, Gwalior</span>
+                  <a href="https://maps.app.goo.gl/vm2GPCc6bBrRjVhCA" target="_blank" rel="noopener">Open exact pin in Google Maps ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <span>IPS Group of Colleges <i>·</i> Shivpuri Link Road, Gwalior</span>
+          <span>Student Campus Guide</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <button class="chat-launcher" id="chatLauncher" type="button" aria-label="Open campus helper">
+    ✳ <span>Campus helper</span>
+  </button>
+  <aside class="chat-panel" id="chatPanel" aria-hidden="true" aria-label="Campus helper chat">
+    <div class="chat-header">
+      <div>
+        <span class="chat-avatar">✳</span>
+        <div><strong>Campus helper</strong><small>Quick answers about IPS campus</small></div>
+      </div>
+      <button id="closeChat" type="button" aria-label="Close chat">×</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-bubble">Hi! Ask me about campus buildings, library timings, sports facilities, or hostel details.</div>
+    </div>
+    <div class="chat-suggestions">
+      <button type="button" data-question="Tell me about campus buildings">Buildings</button>
+      <button type="button" data-question="What are the library timings?">Library</button>
+      <button type="button" data-question="Tell me about hostel facilities">Hostel</button>
+      <button type="button" data-question="What sports facilities are available?">Sports</button>
+    </div>
+    <form class="chat-form" id="chatForm">
+      <input id="chatInput" type="text" placeholder="Ask a question…" autocomplete="off">
+      <button type="submit" aria-label="Send message">→</button>
+    </form>
+  </aside>
+
+  <div class="building-modal" id="buildingModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="building-modal-card">
+      <button class="modal-close" id="closeBuildingModal" type="button" aria-label="Close building details">✕</button>
+      <div class="modal-photo-wrap">
+        <img id="modalImg" src="" alt="">
+        <span class="modal-badge" id="modalNumber"></span>
+      </div>
+      <div class="modal-body">
+        <span class="place-label" id="modalCategory"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalSummary"></p>
+        <div class="modal-facts" id="modalFacts"></div>
+        <div class="modal-actions">
+          <span class="modal-zone" id="modalZone"></span>
+          <button class="button button-orange" id="modalMapBtn" type="button" data-view="map" data-destination="">
+            View on map <span>↗</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="building-modal" id="courseModal" aria-hidden="true" role="dialog" aria-labelledby="courseModalTitle">
+    <div class="building-modal-card course-modal-card">
+      <button class="modal-close" id="closeCourseModal" type="button" aria-label="Close course details">✕</button>
+      <div class="course-modal-banner">
+        <span class="course-modal-pill" id="courseModalLevel"></span>
+        <span class="place-label" id="courseModalStream"></span>
+        <h2 id="courseModalTitle"></h2>
+        <p id="courseModalCollege"></p>
+      </div>
+      <div class="modal-body">
+        <div class="modal-facts" id="courseModalFacts"></div>
+        <div class="course-modal-section" id="courseModalBranchesWrap">
+          <h4>Branches / Specializations &amp; Intake</h4>
+          <div class="course-branch-table" id="courseModalBranches"></div>
+        </div>
+        <div class="course-modal-section">
+          <h4>Admission Eligibility</h4>
+          <p class="course-eligibility-text" id="courseModalEligibility"></p>
+        </div>
+        <div class="course-join-panel" id="courseJoinPanel" hidden>
+          <div class="course-join-header">
+            <span class="place-label">ADMISSION HELPLINE &amp; CONTACT</span>
+            <a class="quiet-link" href="https://ipsgwalior.org/admission_enquiry/" target="_blank" rel="noopener">Official Enquiry Form ↗</a>
+          </div>
+          <div class="course-join-grid" id="courseJoinDetails"></div>
+        </div>
+        <div class="modal-actions">
+          <span class="modal-zone" id="courseModalAffiliation"></span>
+          <button class="button button-orange" id="courseModalJoinBtn" type="button" aria-expanded="false" aria-controls="courseJoinPanel">
+            Want to join? <span>→</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="building-modal" id="dignitaryModal" aria-hidden="true" role="dialog" aria-labelledby="digModalName">
+    <div class="building-modal-card dig-modal-card">
+      <button class="modal-close" id="closeDignitaryModal" type="button" aria-label="Close member profile">✕</button>
+      <div class="dig-modal-banner">
+        <div class="dig-modal-avatar" id="digModalAvatar"></div>
+        <div>
+          <span class="course-modal-pill" id="digModalTier"></span>
+          <span class="place-label" id="digModalDept"></span>
+          <h2 id="digModalName"></h2>
+          <p id="digModalRole"></p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-facts" id="digModalFacts"></div>
+        <div class="course-modal-section" id="digModalExtraWrap">
+          <h4>Specializations, Research &amp; Responsibilities</h4>
+          <p class="course-eligibility-text" id="digModalExtra"></p>
+        </div>
+        <div class="modal-actions">
+          <span class="modal-zone" id="digModalContact"></span>
+          <span class="dig-source-note" id="digModalSource"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sport Details Modal -->
+  <div class="building-modal" id="sportModal" aria-hidden="true" role="dialog" aria-labelledby="sportModalTitle">
+    <div class="building-modal-card sport-modal-card">
+      <button class="modal-close" id="closeSportModal" type="button" aria-label="Close sport details">✕</button>
+      <div class="modal-photo-wrap sport-modal-photo">
+        <img id="sportModalImg" src="" alt="">
+        <span class="modal-badge" id="sportModalBadge"></span>
+      </div>
+      <div class="modal-body">
+        <span class="place-label" id="sportModalCategory"></span>
+        <h2 id="sportModalTitle"></h2>
+        <p id="sportModalSummary"></p>
+
+        <div class="sport-modal-coach-strip" id="sportModalCoach"></div>
+
+        <div class="sport-detail-grid" id="sportModalDetails"></div>
+
+        <div class="sport-terms-callout" id="sportModalTerms"></div>
+
+        <div class="modal-actions">
+          <span class="modal-zone" id="sportModalVenue"></span>
+          <button class="button button-orange" id="sportModalGuideBtn" type="button" data-scroll="sports-guide">
+            Full joining &amp; rules <span>↓</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Coach Profile Modal -->
+  <div class="building-modal" id="coachModal" aria-hidden="true" role="dialog" aria-labelledby="coachModalName">
+    <div class="building-modal-card coach-modal-card">
+      <button class="modal-close" id="closeCoachModal" type="button" aria-label="Close coach profile">✕</button>
+      <div class="coach-modal-hero">
+        <div class="coach-modal-avatar" id="coachModalAvatar" data-initials="">
+          <img id="coachModalImg" src="" alt="" onerror="this.style.display='none'">
+        </div>
+        <div class="coach-modal-intro">
+          <span class="place-label" id="coachModalRole"></span>
+          <h2 id="coachModalName"></h2>
+          <p class="coach-modal-niche" id="coachModalNiche"></p>
+          <div class="coach-modal-badges" id="coachModalBadges"></div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p id="coachModalBio"></p>
+        <div class="modal-facts" id="coachModalFacts"></div>
+        <div class="coach-modal-sports-wrap">
+          <span class="place-label">SPORTS HANDLED (CLICK TO VIEW)</span>
+          <div class="coach-sport-pills" id="coachModalSports"></div>
+        </div>
+        <div class="modal-actions">
+          <span class="modal-zone" id="coachModalOffice"></span>
+          <a class="button button-navy" id="coachModalCall" href="#">Call / Contact ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="dignitaries-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
